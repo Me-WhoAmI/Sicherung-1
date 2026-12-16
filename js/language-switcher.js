@@ -356,10 +356,12 @@ const translations = {
         "exp2_item2_new": "English technical discussions on AI/ML theory, model architectures (transformers), training/inference & hardware/infrastructure",
         "exp2_item3_new": "Active reading & comprehension of English-language AI literature and documentation",        
         "experience_title": "Professional Experience",
+        
         "exp1_date": "09/2024 - 07/2026",
         "exp1_title": "Professional Reorientation",
         "exp1_company": "Self-employed",
         "exp1_subtitle_ai": "Artificial Intelligence & System Understanding",
+        "exp1_item_quantum": "Quantum Computing – Fundamentals",
         "exp1_item_agents": "AI Agents & Autonomous Systems",
         "exp1_item_llm": "Language Models & Transformer Architectures",
         "exp1_item_neural": "Neural Network Architectures (MLP, CNN, Special Cases)",
