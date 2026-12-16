@@ -61,10 +61,12 @@ const translations = {
         "exp2_item2_new": "Englische Fachgespräche zu AI/ML-Theorie, Modellarchitekturen (Transformer), Training/Inferenz & Hardware/Infrastruktur",
         "exp2_item3_new": "Aktives Lesen & Verstehen englischsprachiger KI-Fachliteratur und Dokumentation",        
         "experience_title": "Berufliche Erfahrung",
+        
         "exp1_date": "09/2024 - 07/2026",
         "exp1_title": "Berufliche Neuorientierung",
         "exp1_company": "Selbständig",
         "exp1_subtitle_ai": "Künstliche Intelligenz & Systemverständnis",
+        "exp1_item_quantum": "Quantencomputing - Grundlagen",
         "exp1_item_agents": "KI-Agenten & autonome Systeme",
         "exp1_item_llm": "Sprachmodelle & Transformer-Architekturen",
         "exp1_item_neural": "Neuronale Netzarchitekturen (MLP, CNN, Spezialfälle)",
